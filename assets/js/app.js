@@ -144,7 +144,7 @@
       '<div id="sample-bar" class="sample-bar"' + (SITE.showSampleNotice ? "" : " hidden") + ">" + esc(t("sample")) + "</div>" +
       '<header class="topbar"><div class="wrap topbar-in">' +
         '<a class="brand" href="index.html" aria-label="' + esc(t("nav.home")) + '">' +
-          '<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 19c4-1 6-5 10-6 3-.8 5 .2 7 2l2-.6-1.6 1.8c-.6 3-3 5-6.4 5H11z" fill="currentColor"/></svg>' +
+          '<img class="brand-mark" src="assets/img/grebe-icon.jpg" alt="" width="34" height="34">' +
           '<span class="brand-name">' + LOGO + '<span class="brand-sub">' + esc(t("brand.sub")) + "</span></span></a>" +
         '<nav class="nav" aria-label="' + esc(t("nav.label")) + '">' + PAGES.map(function (p) {
           return '<a href="' + p.href + '"' + (p.id === PAGE ? ' aria-current="page"' : "") + ">" + esc(t(p.t)) + "</a>";

@@ -78,7 +78,7 @@ p { margin: 0; }
 }
 .topbar-in { display: flex; align-items: center; gap: 24px; min-height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
-.brand-mark { width: 28px; height: 28px; color: var(--accent); }
+.brand-mark { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1.5px var(--accent); }
 .brand-logo { display: block; height: 30px; width: auto; overflow: visible; color: var(--ink); }
 .brand-logo g { stroke-width: 10; }
 .brand-name { font-family: var(--f-display); font-weight: 600; font-size: 1.35rem; display: flex; align-items: center; gap: 8px; line-height: 1.1; }
