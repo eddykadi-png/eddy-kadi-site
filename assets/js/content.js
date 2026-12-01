@@ -38,7 +38,7 @@ window.SITE = {
   showSampleNotice: false,
   copyrightYear: 2026,
   // Date of your latest eBird import; shown as "Last updated" if it is the newest date.
-  listUpdated: "2026-11-19",
+  listUpdated: "2026-12-01",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
   photoVersion: "1"
