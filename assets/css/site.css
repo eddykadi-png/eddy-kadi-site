@@ -79,7 +79,9 @@ p { margin: 0; }
 .topbar-in { display: flex; align-items: center; gap: 24px; min-height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
 .brand-mark { width: 28px; height: 28px; color: var(--accent); }
-.brand-name { font-family: var(--f-display); font-weight: 600; font-size: 1.35rem; display: flex; align-items: baseline; gap: 8px; line-height: 1.1; }
+.brand-logo { display: block; height: 30px; width: auto; overflow: visible; color: var(--ink); }
+.brand-logo g { stroke-width: 10; }
+.brand-name { font-family: var(--f-display); font-weight: 600; font-size: 1.35rem; display: flex; align-items: center; gap: 8px; line-height: 1.1; }
 .brand-sub { font-family: var(--f-body); font-style: italic; font-size: 1.05rem; color: var(--mark); }
 @media (max-width: 420px) { .brand-sub { display: none; } }
 .nav { display: flex; gap: 22px; margin-left: auto; font-family: var(--f-mono); font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
@@ -134,7 +136,8 @@ p { margin: 0; }
   .hero-in.wrap { padding-block: 8px 36px; padding-inline: var(--gutter); }
   .hero-name { font-size: clamp(3.2rem, 15vw, 6rem); }
 }
-.hero-logo { display: block; width: min(100%, 4.3em); height: auto; overflow: visible; }
+.hero-logo { display: block; width: min(100%, 5.2em); height: auto; overflow: visible; }
+.hero-logo g { stroke-width: 7; }
 .hero-sub { font-family: var(--f-body); font-style: italic; font-weight: 400; font-size: .36em; letter-spacing: 0; line-height: 1; color: var(--night-mark); padding-left: .12em; }
 .hero-lede { max-width: 34ch; font-size: clamp(1.15rem, 2vw, 1.4rem); color: var(--night-ink); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
