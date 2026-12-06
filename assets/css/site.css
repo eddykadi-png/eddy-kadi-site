@@ -352,6 +352,9 @@ a.chip { text-decoration: none; display: inline-block; }
 /* ---- about ---- */
 .about { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 6vw, 80px); align-items: start; }
 .prose { display: grid; gap: 1em; max-width: 62ch; font-size: 1.2rem; }
+.prose h3 { margin-top: .7em; }
+.prose h3:first-child { margin-top: 0; }
+.prose .tagline { font-style: italic; color: var(--accent); margin-top: .4em; }
 .contact { border-top: 2px solid var(--ink); padding-top: 16px; display: grid; gap: 12px; }
 .contact h2 { font-size: 1.3rem; }
 .contact-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }

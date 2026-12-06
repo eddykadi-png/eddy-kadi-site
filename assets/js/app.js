@@ -458,7 +458,11 @@
 
   /* ---------- about ---------- */
   function renderAbout() {
-    $("#about-body").innerHTML = (ABOUT[lang] || ABOUT.en || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+    $("#about-body").innerHTML = (ABOUT[lang] || ABOUT.en || []).map(function (p) {
+      if (p.indexOf("## ") === 0) return "<h3>" + esc(p.slice(3)) + "</h3>";
+      if (p.indexOf("> ") === 0) return '<p class="tagline">' + esc(p.slice(2)) + "</p>";
+      return "<p>" + esc(p) + "</p>";
+    }).join("");
     var c = "<h2>" + esc(t("contact.title")) + "</h2>";
     if (SITE.email) c += '<div class="contact-row"><code id="email-text">' + esc(SITE.email) + '</code><button type="button" id="copy-email">' + esc(t("contact.copy")) + "</button></div>";
     if (SITE.instagram) c += '<a href="' + esc(SITE.instagram) + '" target="_blank" rel="noopener">Instagram ↗</a>';

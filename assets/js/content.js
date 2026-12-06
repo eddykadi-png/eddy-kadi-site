@@ -773,12 +773,43 @@ window.STORIES = [
    À PROPOS — votre biographie, un paragraphe par chaîne.
    --------------------------------------------------------------------- */
 window.ABOUT = {
+  /* "## " starts a section heading, "> " the closing tagline. */
   en: [
-    "I photograph wild birds and, now and then, the mammals that share their habitats. This site is my working record: every species I have identified, the photographs I am happy with, and notes from the field.",
-    "Replace this text with your own story: where you started birding, the places you return to, and the gear you carry."
+    "## Behind the Lens – Eddy Kadi",
+    "Welcome to my photographic journal.",
+    "I'm Eddy Kadi, a wildlife and bird photographer based in Windhoek, Namibia.",
+    "My love for the wild grew naturally over more than a decade working on the road. As a French-speaking tour operator and guide running Suntrail Tours & Safaris, I've spent years crossing Namibia's landscapes—and somewhere along those miles, watching wildlife turned into a quiet obsession with photographing it.",
+    "What started as simple curiosity about the birds and animals around camp slowly became the way I experience the bush.",
+    "## How I Shoot",
+    "Birds sit at the heart of what I do. Their colours, habits, shifting light and split-second movements force you to slow down and pay attention. I also enjoy photographing the mammals that share their habitats, usually when the bush is quietest.",
+    "I keep my approach simple and unhurried. I have no interest in staging a shot or pushing too close; I'd much rather sit quietly, read the behaviour and let the moment happen on its own terms.",
+    "Most days, you'll find me shooting with a Canon EOS 7D Mark II and a Canon EF 400mm f/5.6L USM lens. It's a straightforward, reliable setup that lets me focus on watching, waiting and getting the timing right rather than fussing with gear.",
+    "## On the Road",
+    "Living in Namibia puts some of Southern Africa's best wilderness right on my doorstep, and my travels regularly take me across the border into Botswana, South Africa and further afield.",
+    "Every landscape brings a different rhythm, new species and fresh challenges. No matter how many times I visit a place, there's always something I haven't seen before—or a shot I know I can do better next time.",
+    "## My Field Notes",
+    "Think of this site as my working field journal: the species I've tracked down, the frames I'm proud of and the stories behind them.",
+    "It's where my eBird sightings, location notes and photographs all live together. I still consider myself a student of both wildlife and the camera, so this isn't meant to be a polished, finished gallery. It's an ongoing record of time spent outdoors, paying attention and learning as I go.",
+    "Thanks for stopping by and sharing a bit of the journey.",
+    "> Observe. Discover. Photograph."
   ],
   fr: [
-    "Je photographie les oiseaux sauvages et, de temps en temps, les mammifères qui partagent leurs milieux. Ce site est mon carnet de travail : chaque espèce identifiée, les photos qui me plaisent et des notes de terrain.",
-    "Remplacez ce texte par votre propre histoire : vos débuts en ornithologie, les lieux où vous revenez, le matériel que vous emportez."
+    "## Derrière l'objectif – Eddy Kadi",
+    "Bienvenue dans mon journal photographique.",
+    "Je suis Eddy Kadi, photographe animalier et d'oiseaux basé à Windhoek, en Namibie.",
+    "Mon amour de la nature sauvage est né tout naturellement de plus de dix ans passés sur la route. Voyagiste et guide francophone à la tête de Suntrail Tours & Safaris, j'ai sillonné les paysages namibiens pendant des années — et quelque part au fil des kilomètres, observer la faune est devenu une passion discrète : la photographier.",
+    "Ce qui n'était au départ qu'une simple curiosité pour les oiseaux et les animaux autour du camp est peu à peu devenu ma façon de vivre le bush.",
+    "## Ma façon de photographier",
+    "Les oiseaux sont au cœur de ce que je fais. Leurs couleurs, leurs habitudes, la lumière changeante et leurs mouvements d'une fraction de seconde obligent à ralentir et à être attentif. J'aime aussi photographier les mammifères qui partagent leurs milieux, surtout quand le bush est le plus calme.",
+    "Mon approche reste simple et sans précipitation. Je n'ai aucune envie de mettre en scène une photo ni de m'approcher trop près ; je préfère de loin m'asseoir en silence, lire le comportement et laisser le moment venir de lui-même.",
+    "La plupart du temps, je photographie avec un Canon EOS 7D Mark II et un objectif Canon EF 400mm f/5.6L USM. Un équipement simple et fiable, qui me permet de me concentrer sur l'observation, l'attente et le bon moment plutôt que sur le matériel.",
+    "## Sur la route",
+    "Vivre en Namibie, c'est avoir certaines des plus belles étendues sauvages d'Afrique australe à ma porte, et mes voyages me mènent régulièrement de l'autre côté de la frontière, au Botswana, en Afrique du Sud et plus loin encore.",
+    "Chaque paysage a son propre rythme, ses nouvelles espèces et ses défis. Peu importe combien de fois je retourne quelque part, il y a toujours quelque chose que je n'ai jamais vu — ou une photo que je sais pouvoir mieux réussir la prochaine fois.",
+    "## Mes notes de terrain",
+    "Voyez ce site comme mon carnet de terrain : les espèces que j'ai trouvées, les images dont je suis fier et les histoires qui les accompagnent.",
+    "C'est ici que mes observations eBird, mes notes de lieux et mes photos se retrouvent ensemble. Je me considère toujours comme un élève, de la nature comme de la photographie : ce site n'est donc pas une galerie léchée et achevée, mais le récit continu du temps passé dehors, à observer et à apprendre en chemin.",
+    "Merci de votre visite et de partager un bout du voyage.",
+    "> Observer. Découvrir. Photographier."
   ]
 };
