@@ -16,7 +16,7 @@
 window.SITE = {
   name: "Eddy Kadi",
   // Contact shown on the About page. Leave "" to hide.
-  email: "your-email@example.com",
+  email: "",
   instagram: "",            // e.g. "https://instagram.com/yourname"
   ebird: "",                // e.g. "https://ebird.org/profile/XXXX"
   // Photos newer than this many days get a "NEW" marker automatically.
@@ -428,7 +428,7 @@ window.PHOTOS = [
   { id: "southern-carmine-bee-eater-01", species: "southern-carmine-bee-eater", src: "photos/birds/southern-carmine-bee-eater-01.jpg", orient: "landscape", focus: "22% 50%", date: "2026-09-26", place: "Kazile Island Lodge, Zambezi, Namibia", gps: "-17.9030, 23.3177",
     caption: { en: "Two birds at the nesting burrows in a sandy bank.",
                fr: "Deux oiseaux devant les terriers de nidification d'une berge sablonneuse." } },
-  { id: "southern-carmine-bee-eater-02", species: "southern-carmine-bee-eater", src: "photos/birds/southern-carmine-bee-eater-02.jpg", orient: "landscape", date: "2026-09-29", place: "Chobe NP, Kasane, Botswana",
+  { id: "southern-carmine-bee-eater-02", species: "southern-carmine-bee-eater", src: "photos/birds/southern-carmine-bee-eater-02.jpg", orient: "landscape", date: "2026-09-29", place: "Chobe NP, Botswana",
     caption: { en: "Resting on the sand, with another bird's tail just in the frame.",
                fr: "Posé sur le sable, la queue d'un autre oiseau visible au bord de l'image." } },
   { id: "yellow-billed-hornbill-02", species: "southern-yellow-billed-hornbill", src: "photos/birds/yellow-billed-hornbill-02.jpg", orient: "landscape", date: "2026-07-15", place: "Etosha NP, Namibia",

@@ -469,6 +469,7 @@
     if (SITE.instagram) c += '<a href="' + esc(SITE.instagram) + '" target="_blank" rel="noopener">Instagram ↗</a>';
     if (SITE.ebird) c += '<a href="' + esc(SITE.ebird) + '" target="_blank" rel="noopener">eBird ↗</a>';
     $("#contact").innerHTML = c;
+    $("#contact").hidden = !(SITE.email || SITE.instagram || SITE.ebird);
     var cb = $("#copy-email");
     if (cb) cb.onclick = function () {
       var done = function () { cb.textContent = t("contact.copied"); setTimeout(function () { cb.textContent = t("contact.copy"); }, 1600); };
