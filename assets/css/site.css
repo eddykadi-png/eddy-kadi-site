@@ -175,18 +175,18 @@ p { margin: 0; }
   color: var(--night-ink); padding-block: clamp(44px, 7vw, 84px) clamp(30px, 4vw, 44px);
 }
 .page-head .wrap { display: grid; gap: 10px; }
-/* Checklist page: a photo fills the right side of the dark header, fading into it. */
+/* Checklist page: a photo fills the whole dark header; a fade on the left keeps the text readable. */
 .page-head { position: relative; overflow: hidden; }
 .page-head-photo { display: none; }
-.page-head.has-photo .page-head-photo { display: block; position: absolute; top: 0; right: 0; bottom: 0; width: 48%; }
+.page-head.has-photo .page-head-photo { display: block; position: absolute; inset: 0; }
 .page-head-photo .ph { position: absolute; inset: 0; }
 .page-head-photo .plate > * { display: none; }
-.page-head-photo::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, var(--night) 0, rgb(11 18 16 / 0) 22%); }
+.page-head-photo::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgb(11 18 16 / .92) 0, rgb(11 18 16 / .75) 30%, rgb(11 18 16 / 0) 62%); }
 .page-head.has-photo .wrap { position: relative; z-index: 3; }
 .page-head.has-photo .wrap > * { max-width: min(52%, 60ch); }
 @media (max-width: 760px) {
   .page-head.has-photo { padding-top: 0; }
-  .page-head.has-photo .page-head-photo { position: relative; width: auto; aspect-ratio: 16 / 10; margin-bottom: 22px; }
+  .page-head.has-photo .page-head-photo { position: relative; inset: auto; aspect-ratio: 3 / 1; margin-bottom: 22px; }
   .page-head-photo::after { background: linear-gradient(180deg, rgb(11 18 16 / 0) 70%, var(--night)); }
   .page-head.has-photo .wrap > * { max-width: none; }
 }

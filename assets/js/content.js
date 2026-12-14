@@ -31,8 +31,8 @@ window.SITE = {
   // Photo on the home-page "Checklist" card: a close-up where the eye is clearly visible.
   // Shown on the home-page "Checklist" card and at the top of the checklist page.
   // A photo id from PHOTOS, or a file path; leave "" to pick a recent photo automatically.
-  checklistPhoto: "yellow-billed-hornbill-03",   // Southern Yellow-billed Hornbill close-up, Etosha
-  checklistFocus: "50% 45%",
+  checklistPhoto: "assets/img/checklist-banner.jpg",   // African Snipe banner, Marievale
+  checklistFocus: "35% 40%",
   checklistZoom: 1,     // 1 = whole photo; higher zooms in towards the focus point
   // Shows a thin bar saying the content is sample data.
   showSampleNotice: false,
