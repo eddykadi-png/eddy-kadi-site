@@ -41,7 +41,7 @@ window.SITE = {
   listUpdated: "2026-12-01",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
-  photoVersion: "2"
+  photoVersion: "3"
 };
 
 /* ---------------------------------------------------------------------
