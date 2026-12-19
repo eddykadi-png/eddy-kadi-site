@@ -651,7 +651,10 @@ window.PHOTOS = [
                fr: "Sur une souche usée : plumage brun roux, bec jaune et longue queue fourchue." } },
   { id: "yellow-billed-kite-02", species: "yellow-billed-kite", src: "photos/birds/yellow-billed-kite-02.jpg", orient: "landscape", date: "2017-01-14", place: "Etosha NP (Sprokieswoud), Namibia", gps: "-19.0914, 15.6340",
     caption: { en: "Six kites sharing one dead tree, most of them watching the camera.",
-               fr: "Six milans réunis dans un même arbre mort, la plupart tournés vers l'objectif." } }
+               fr: "Six milans réunis dans un même arbre mort, la plupart tournés vers l'objectif." } },
+  { id: "white-backed-vulture-01", species: "white-backed-vulture", src: "photos/birds/white-backed-vulture-01.jpg", orient: "landscape", date: "2016-10-27", place: "Chobe River boat trip, Botswana",
+    caption: { en: "Standing on bare sandy ground, side-on: dark face and heavy black bill, long neck with thin pale down.",
+               fr: "De profil sur un sol sablonneux : face sombre, puissant bec noir et long cou au fin duvet pâle." } }
 ];
 
 /* ---------------------------------------------------------------------
