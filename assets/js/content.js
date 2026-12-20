@@ -38,7 +38,7 @@ window.SITE = {
   showSampleNotice: false,
   copyrightYear: 2026,
   // Date of your latest eBird import; shown as "Last updated" if it is the newest date.
-  listUpdated: "2026-12-01",
+  listUpdated: "2026-12-20",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
   photoVersion: "3"
@@ -83,11 +83,14 @@ window.FAMILIES = [
   { id: "picidae",     sci: "Picidae",     en: "Woodpeckers", fr: "Pics",             hue: 55 },
   { id: "malaconotidae", sci: "Malaconotidae", en: "Bushshrikes and allies", fr: "Gladiateurs et alliés", hue: 85 },
   { id: "dicruridae", sci: "Dicruridae", en: "Drongos", fr: "Drongos", hue: 240 },
+  { id: "laniidae", sci: "Laniidae", en: "Shrikes", fr: "Pies-grièches", hue: 12 },
+  { id: "acrocephalidae", sci: "Acrocephalidae", en: "Reed warblers and allies", fr: "Rousserolles et alliés", hue: 70 },
   { id: "hirundinidae", sci: "Hirundinidae", en: "Swallows", fr: "Hirondelles", hue: 225 },
   { id: "leiothrichidae", sci: "Leiothrichidae", en: "Laughingthrushes and babblers", fr: "Garrulaxes et cratéropes", hue: 40 },
   { id: "buphagidae",  sci: "Buphagidae",  en: "Oxpeckers",   fr: "Piqueboeufs",      hue: 45 },
   { id: "muscicapidae", sci: "Muscicapidae", en: "Old World flycatchers", fr: "Gobemouches et traquets", hue: 20 },
   { id: "ploceidae",   sci: "Ploceidae",   en: "Weavers and allies", fr: "Tisserins et alliés", hue: 48 },
+  { id: "estrildidae", sci: "Estrildidae", en: "Waxbills and allies", fr: "Astrilds et alliés", hue: 210 },
   { id: "viduidae", sci: "Viduidae", en: "Whydahs and indigobirds", fr: "Veuves et combassous", hue: 300 },
   { id: "motacillidae", sci: "Motacillidae", en: "Wagtails and pipits", fr: "Bergeronnettes et pipits", hue: 30 },
   { id: "fringillidae", sci: "Fringillidae", en: "Finches and allies", fr: "Fringilles et alliés", hue: 52 }
@@ -237,6 +240,10 @@ window.BIRDS = [
     first: "2016-11-01", where: "Chobe NP, Botswana", checklist: "S411705386" },
   { id: "fork-tailed-drongo", family: "dicruridae", en: "Fork-tailed Drongo", fr: "Drongo brillant", sci: "Dicrurus adsimilis",
     first: "2017-01-14", where: "Etosha NP (Arendsnes), Namibia", gps: "-18.9775, 15.4095", checklist: "S415219884" },
+  { id: "red-backed-shrike", family: "laniidae", en: "Red-backed Shrike", fr: "Pie-grièche écorcheur", sci: "Lanius collurio",
+    first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418294233" },
+  { id: "lesser-swamp-warbler", family: "acrocephalidae", en: "Lesser Swamp Warbler", fr: "Rousserolle à bec fin", sci: "Acrocephalus gracilirostris",
+    first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418286868" },
   { id: "white-throated-swallow", family: "hirundinidae", en: "White-throated Swallow", fr: "Hirondelle à gorge blanche", sci: "Hirundo albigularis",
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Duiker Hide), Gauteng, South Africa", checklist: "S412795353" },
   { id: "greater-striped-swallow", family: "hirundinidae", en: "Greater Striped Swallow", fr: "Hirondelle à tête rousse", sci: "Cecropis cucullata",
@@ -257,6 +264,10 @@ window.BIRDS = [
     first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S412998225" },
   { id: "long-tailed-widowbird", family: "ploceidae", en: "Long-tailed Widowbird", fr: "Euplecte à longue queue", sci: "Euplectes progne",
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Duiker Hide), Gauteng, South Africa", checklist: "S412801873" },
+  { id: "common-waxbill", family: "estrildidae", en: "Common Waxbill", fr: "Astrild ondulé", sci: "Estrilda astrild",
+    first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418283697" },
+  { id: "southern-cordonbleu", family: "estrildidae", en: "Southern Cordonbleu", fr: "Cordonbleu de l'Angola", sci: "Uraeginthus angolensis",
+    first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418295741" },
   { id: "pin-tailed-whydah", family: "viduidae", en: "Pin-tailed Whydah", fr: "Veuve dominicaine", sci: "Vidua macroura",
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Shorebird Pond), Gauteng, South Africa", checklist: "S412807447" },
   { id: "cape-wagtail", family: "motacillidae", en: "Cape Wagtail", fr: "Bergeronnette du Cap", sci: "Motacilla capensis",
@@ -654,7 +665,16 @@ window.PHOTOS = [
                fr: "Six milans réunis dans un même arbre mort, la plupart tournés vers l'objectif." } },
   { id: "white-backed-vulture-01", species: "white-backed-vulture", src: "photos/birds/white-backed-vulture-01.jpg", orient: "landscape", date: "2016-10-27", place: "Chobe River boat trip, Botswana",
     caption: { en: "Standing on bare sandy ground, side-on: dark face and heavy black bill, long neck with thin pale down.",
-               fr: "De profil sur un sol sablonneux : face sombre, puissant bec noir et long cou au fin duvet pâle." } }
+               fr: "De profil sur un sol sablonneux : face sombre, puissant bec noir et long cou au fin duvet pâle." } },
+  { id: "southern-red-bishop-03", species: "southern-red-bishop", src: "photos/birds/southern-red-bishop-03.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "A breeding male on a reed, looking back over its glowing orange plumage.",
+               fr: "Un mâle nuptial sur un roseau, tête tournée, plumage orange éclatant." } },
+  { id: "southern-red-bishop-04", species: "southern-red-bishop", src: "photos/birds/southern-red-bishop-04.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "A streaky brown bird with a yellow eyebrow, clinging to a reed stem.",
+               fr: "Un oiseau brun strié au sourcil jaune, agrippé à une tige de roseau." } },
+  { id: "southern-masked-weaver-02", species: "southern-masked-weaver", src: "photos/birds/southern-masked-weaver-02.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Clinging to a freshly woven green nest, an old dry one hanging alongside.",
+               fr: "Agrippé à un nid vert fraîchement tissé, à côté d'un vieux nid sec." } }
 ];
 
 /* ---------------------------------------------------------------------
