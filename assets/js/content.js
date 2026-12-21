@@ -674,7 +674,25 @@ window.PHOTOS = [
                fr: "Un oiseau brun strié au sourcil jaune, agrippé à une tige de roseau." } },
   { id: "southern-masked-weaver-02", species: "southern-masked-weaver", src: "photos/birds/southern-masked-weaver-02.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
     caption: { en: "Clinging to a freshly woven green nest, an old dry one hanging alongside.",
-               fr: "Agrippé à un nid vert fraîchement tissé, à côté d'un vieux nid sec." } }
+               fr: "Agrippé à un nid vert fraîchement tissé, à côté d'un vieux nid sec." } },
+  { id: "lesser-swamp-warbler-01", species: "lesser-swamp-warbler", src: "photos/birds/lesser-swamp-warbler-01.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "On a fallen reed stem among dry leaves: warm brown back, white throat and a thin pale eyebrow.",
+               fr: "Sur une tige de roseau tombée parmi les feuilles sèches : dos brun chaud, gorge blanche et fin sourcil pâle." } },
+  { id: "lesser-swamp-warbler-02", species: "lesser-swamp-warbler", src: "photos/birds/lesser-swamp-warbler-02.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Hanging head-down from a green reed to pick food from the water's surface.",
+               fr: "Suspendu la tête en bas à un roseau vert pour picorer à la surface de l'eau." } },
+  { id: "lesser-swamp-warbler-03", species: "lesser-swamp-warbler", src: "photos/birds/lesser-swamp-warbler-03.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "With a small insect in its long, slender bill, among broken reeds.",
+               fr: "Un petit insecte dans son long bec fin, parmi les roseaux cassés." } },
+  { id: "southern-cordonbleu-01", species: "southern-cordonbleu", src: "photos/birds/southern-cordonbleu-01.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Seen from behind on stony ground, looking back: sky-blue face and tail, brown back.",
+               fr: "Vu de dos sur un sol caillouteux, tête tournée : face et queue bleu ciel, dos brun." } },
+  { id: "southern-cordonbleu-02", species: "southern-cordonbleu", src: "photos/birds/southern-cordonbleu-02.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Side-on in the grass: blue face and long blue tail, the rest soft brown — likely a female.",
+               fr: "De profil dans l'herbe : face et longue queue bleues, le reste brun doux — sans doute une femelle." } },
+  { id: "southern-cordonbleu-03", species: "southern-cordonbleu", src: "photos/birds/southern-cordonbleu-03.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "A male on a clod of earth, blue from face to flanks, with another bird blurred behind.",
+               fr: "Un mâle sur une motte de terre, bleu de la face aux flancs, un autre oiseau flou derrière." } }
 ];
 
 /* ---------------------------------------------------------------------
