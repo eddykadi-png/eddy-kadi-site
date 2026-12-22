@@ -41,7 +41,7 @@ window.SITE = {
   listUpdated: "2026-12-20",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
-  photoVersion: "3"
+  photoVersion: "4"
 };
 
 /* ---------------------------------------------------------------------
@@ -84,6 +84,7 @@ window.FAMILIES = [
   { id: "malaconotidae", sci: "Malaconotidae", en: "Bushshrikes and allies", fr: "Gladiateurs et alliés", hue: 85 },
   { id: "dicruridae", sci: "Dicruridae", en: "Drongos", fr: "Drongos", hue: 240 },
   { id: "laniidae", sci: "Laniidae", en: "Shrikes", fr: "Pies-grièches", hue: 12 },
+  { id: "cisticolidae", sci: "Cisticolidae", en: "Cisticolas and allies", fr: "Cisticoles et alliés", hue: 35 },
   { id: "acrocephalidae", sci: "Acrocephalidae", en: "Reed warblers and allies", fr: "Rousserolles et alliés", hue: 70 },
   { id: "hirundinidae", sci: "Hirundinidae", en: "Swallows", fr: "Hirondelles", hue: 225 },
   { id: "leiothrichidae", sci: "Leiothrichidae", en: "Laughingthrushes and babblers", fr: "Garrulaxes et cratéropes", hue: 40 },
@@ -242,8 +243,12 @@ window.BIRDS = [
     first: "2017-01-14", where: "Etosha NP (Arendsnes), Namibia", gps: "-18.9775, 15.4095", checklist: "S415219884" },
   { id: "red-backed-shrike", family: "laniidae", en: "Red-backed Shrike", fr: "Pie-grièche écorcheur", sci: "Lanius collurio",
     first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418294233" },
+  { id: "zitting-cisticola", family: "cisticolidae", en: "Zitting Cisticola", fr: "Cisticole des joncs", sci: "Cisticola juncidis",
+    first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298" },
   { id: "lesser-swamp-warbler", family: "acrocephalidae", en: "Lesser Swamp Warbler", fr: "Rousserolle à bec fin", sci: "Acrocephalus gracilirostris",
     first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418286868" },
+  { id: "common-reed-warbler", family: "acrocephalidae", en: "Common Reed Warbler", fr: "Rousserolle effarvatte", sci: "Acrocephalus scirpaceus",
+    first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298" },
   { id: "white-throated-swallow", family: "hirundinidae", en: "White-throated Swallow", fr: "Hirondelle à gorge blanche", sci: "Hirundo albigularis",
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Duiker Hide), Gauteng, South Africa", checklist: "S412795353" },
   { id: "greater-striped-swallow", family: "hirundinidae", en: "Greater Striped Swallow", fr: "Hirondelle à tête rousse", sci: "Cecropis cucullata",
@@ -692,7 +697,22 @@ window.PHOTOS = [
                fr: "De profil dans l'herbe : face et longue queue bleues, le reste brun doux — sans doute une femelle." } },
   { id: "southern-cordonbleu-03", species: "southern-cordonbleu", src: "photos/birds/southern-cordonbleu-03.jpg", orient: "landscape", date: "2026-12-19", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
     caption: { en: "A male on a clod of earth, blue from face to flanks, with another bird blurred behind.",
-               fr: "Un mâle sur une motte de terre, bleu de la face aux flancs, un autre oiseau flou derrière." } }
+               fr: "Un mâle sur une motte de terre, bleu de la face aux flancs, un autre oiseau flou derrière." } },
+  { id: "black-crowned-night-heron-03", species: "black-crowned-night-heron", src: "photos/birds/black-crowned-night-heron-03.jpg", orient: "landscape", date: "2017-01-07", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "In flight against a clear blue sky, red eye and black cap catching the light.",
+               fr: "En vol sur un ciel bleu limpide, l'œil rouge et la calotte noire dans la lumière." } },
+  { id: "common-reed-warbler-01", species: "common-reed-warbler", src: "photos/birds/common-reed-warbler-01.jpg", orient: "landscape", date: "2017-01-07", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Gripping two dry stems at once, crown feathers raised.",
+               fr: "Agrippé à deux tiges sèches à la fois, les plumes de la calotte dressées." } },
+  { id: "common-reed-warbler-02", species: "common-reed-warbler", src: "photos/birds/common-reed-warbler-02.jpg", orient: "landscape", date: "2017-01-07", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Leaning forward from a dry stem, tail cocked, plain brown above and pale below.",
+               fr: "Penché en avant depuis une tige sèche, queue relevée, brun uni dessus et pâle dessous." } },
+  { id: "zitting-cisticola-01", species: "zitting-cisticola", src: "photos/birds/zitting-cisticola-01.jpg", orient: "landscape", date: "2017-01-07", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "Among dry stems in low sun: streaked back, pale eye-ring and warm buff flanks.",
+               fr: "Parmi les tiges sèches au soleil bas : dos rayé, cercle oculaire pâle et flancs chamois." } },
+  { id: "zitting-cisticola-02", species: "zitting-cisticola", src: "photos/birds/zitting-cisticola-02.jpg", orient: "landscape", date: "2017-01-07", place: "Gammams Water Care Works, Windhoek, Namibia", gps: "-22.5347, 17.0298",
+    caption: { en: "On a green shrub tip, showing its short streaked tail and rusty flanks.",
+               fr: "Au sommet d'un arbuste vert, montrant sa courte queue rayée et ses flancs roux." } }
 ];
 
 /* ---------------------------------------------------------------------
