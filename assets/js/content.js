@@ -38,7 +38,7 @@ window.SITE = {
   showSampleNotice: false,
   copyrightYear: 2026,
   // Date of your latest eBird import; shown as "Last updated" if it is the newest date.
-  listUpdated: "2026-12-20",
+  listUpdated: "2026-12-26",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
   photoVersion: "4"
@@ -58,6 +58,7 @@ window.FAMILIES = [
   { id: "cuculidae",   sci: "Cuculidae",   en: "Cuckoos",     fr: "Coucous",          hue: 140 },
   { id: "rallidae", sci: "Rallidae", en: "Rails, gallinules and coots", fr: "Râles, gallinules et foulques", hue: 250 },
   { id: "burhinidae", sci: "Burhinidae", en: "Thick-knees", fr: "Œdicnèmes", hue: 40 },
+  { id: "recurvirostridae", sci: "Recurvirostridae", en: "Stilts and avocets", fr: "Échasses et avocettes", hue: 205 },
   { id: "haematopodidae", sci: "Haematopodidae", en: "Oystercatchers", fr: "Huîtriers", hue: 10 },
   { id: "charadriidae", sci: "Charadriidae", en: "Plovers and lapwings", fr: "Pluviers et vanneaux", hue: 32 },
   { id: "jacanidae",   sci: "Jacanidae",   en: "Jacanas",     fr: "Jacanas",          hue: 90 },
@@ -95,7 +96,8 @@ window.FAMILIES = [
   { id: "estrildidae", sci: "Estrildidae", en: "Waxbills and allies", fr: "Astrilds et alliés", hue: 210 },
   { id: "viduidae", sci: "Viduidae", en: "Whydahs and indigobirds", fr: "Veuves et combassous", hue: 300 },
   { id: "motacillidae", sci: "Motacillidae", en: "Wagtails and pipits", fr: "Bergeronnettes et pipits", hue: 30 },
-  { id: "fringillidae", sci: "Fringillidae", en: "Finches and allies", fr: "Fringilles et alliés", hue: 52 }
+  { id: "fringillidae", sci: "Fringillidae", en: "Finches and allies", fr: "Fringilles et alliés", hue: 52 },
+  { id: "emberizidae", sci: "Emberizidae", en: "Old World buntings", fr: "Bruants", hue: 22 }
 ];
 
 /* ---------------------------------------------------------------------
@@ -142,6 +144,8 @@ window.BIRDS = [
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Shorebird Pond), Gauteng, South Africa", checklist: "S412806926" },
   { id: "water-thick-knee", family: "burhinidae", en: "Water Thick-knee", fr: "Œdicnème vermiculé", sci: "Burhinus vermiculatus",
     first: "2016-10-31", where: "Zambezi Region, Namibia", gps: "-17.9612, 22.5323", checklist: "S414525738" },
+  { id: "pied-avocet", family: "recurvirostridae", en: "Pied Avocet", fr: "Avocette élégante", sci: "Recurvirostra avosetta",
+    first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352", checklist: "S419798700" },
   { id: "african-oystercatcher", family: "haematopodidae", en: "African Oystercatcher", fr: "Huîtrier de Moquin", sci: "Haematopus moquini",
     first: "2025-12-02", where: "Diaz Point, Lüderitz, Namibia", gps: "-26.6354, 15.0889", checklist: "S407565268" },
   { id: "three-banded-plover", family: "charadriidae", en: "Three-banded Plover", fr: "Gravelot à triple collier", sci: "Thinornis tricollaris",
@@ -168,10 +172,12 @@ window.BIRDS = [
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Flamingo Hide), Gauteng, South Africa", gps: "-26.3579, 28.5153", checklist: "S412799982" },
   { id: "little-grebe", family: "podicipedidae", en: "Little Grebe", fr: "Grèbe castagneux", sci: "Tachybaptus ruficollis",
     first: "2017-01-06", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S414996010" },
+  { id: "eared-grebe", family: "podicipedidae", en: "Eared Grebe", fr: "Grèbe à cou noir", sci: "Podiceps nigricollis",
+    first: "2026-12-24", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352", checklist: "S419794866" },
   { id: "greater-flamingo", family: "phoenicopteridae", en: "Greater Flamingo", fr: "Flamant rose", sci: "Phoenicopterus roseus",
-    first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352" },
+    first: "2017-01-17", where: "Walvis Bay Lagoon, Namibia", gps: "-22.9903, 14.4716", checklist: "S418932355" },
   { id: "lesser-flamingo", family: "phoenicopteridae", en: "Lesser Flamingo", fr: "Flamant nain", sci: "Phoeniconaias minor",
-    first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352" },
+    first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352", checklist: "S418965853" },
   { id: "african-openbill", family: "ciconiidae", en: "African Openbill", fr: "Bec-ouvert africain", sci: "Anastomus lamelligerus",
     first: "2024-03-06", where: "Bwabwata NP (Kwando Core Area), Namibia", gps: "-17.9317, 23.2769", checklist: "S403192810" },
   { id: "marabou-stork", family: "ciconiidae", en: "Marabou Stork", fr: "Marabout d'Afrique", sci: "Leptoptilos crumenifer",
@@ -253,11 +259,11 @@ window.BIRDS = [
   { id: "red-backed-shrike", family: "laniidae", en: "Red-backed Shrike", fr: "Pie-grièche écorcheur", sci: "Lanius collurio",
     first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418294233" },
   { id: "zitting-cisticola", family: "cisticolidae", en: "Zitting Cisticola", fr: "Cisticole des joncs", sci: "Cisticola juncidis",
-    first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298" },
+    first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418898275" },
   { id: "lesser-swamp-warbler", family: "acrocephalidae", en: "Lesser Swamp Warbler", fr: "Rousserolle à bec fin", sci: "Acrocephalus gracilirostris",
     first: "2026-12-19", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418286868" },
   { id: "common-reed-warbler", family: "acrocephalidae", en: "Common Reed Warbler", fr: "Rousserolle effarvatte", sci: "Acrocephalus scirpaceus",
-    first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298" },
+    first: "2017-01-07", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S418898506" },
   { id: "white-throated-swallow", family: "hirundinidae", en: "White-throated Swallow", fr: "Hirondelle à gorge blanche", sci: "Hirundo albigularis",
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Duiker Hide), Gauteng, South Africa", checklist: "S412795353" },
   { id: "greater-striped-swallow", family: "hirundinidae", en: "Greater Striped Swallow", fr: "Hirondelle à tête rousse", sci: "Cecropis cucullata",
@@ -287,7 +293,9 @@ window.BIRDS = [
   { id: "cape-wagtail", family: "motacillidae", en: "Cape Wagtail", fr: "Bergeronnette du Cap", sci: "Motacilla capensis",
     first: "2017-01-05", where: "Gammams Water Care Works, Khomas, Namibia", gps: "-22.5347, 17.0298", checklist: "S415139771" },
   { id: "yellow-canary", family: "fringillidae", en: "Yellow Canary", fr: "Serin de Sainte-Hélène", sci: "Crithagra flaviventris",
-    first: "2026-11-24", where: "Marievale Bird Sanctuary (Shorebird Pond), Gauteng, South Africa", checklist: "S412831164" }
+    first: "2026-11-24", where: "Marievale Bird Sanctuary (Shorebird Pond), Gauteng, South Africa", checklist: "S412831164" },
+  { id: "cape-bunting", family: "emberizidae", en: "Cape Bunting", fr: "Bruant du Cap", sci: "Emberiza capensis",
+    first: "2026-12-26", where: "Twyfelfontein Country Lodge, Kunene, Namibia", gps: "-20.5695, 14.3712", checklist: "S419794358" }
 ];
 
 /* ---------------------------------------------------------------------
@@ -728,7 +736,7 @@ window.PHOTOS = [
   { id: "cape-teal-03", species: "cape-teal", src: "photos/birds/cape-teal-03.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
     caption: { en: "A pair taking off in a burst of spray, white wing patches flashing.",
                fr: "Un couple s'envolant dans une gerbe d'eau, les miroirs blancs des ailes bien visibles." } },
-  { id: "greater-flamingo-01", species: "greater-flamingo", src: "photos/birds/greater-flamingo-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+  { id: "greater-flamingo-01", species: "greater-flamingo", src: "photos/birds/greater-flamingo-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Lagoon, Namibia", gps: "-22.9903, 14.4716",
     caption: { en: "Two striding through the shallows, pink bills tipped black and yellow eyes.",
                fr: "Deux oiseaux avançant dans l'eau peu profonde, bec rose à pointe noire et œil jaune." } },
   { id: "lesser-flamingo-01", species: "lesser-flamingo", src: "photos/birds/lesser-flamingo-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
@@ -742,7 +750,19 @@ window.PHOTOS = [
                fr: "Sur le sable humide : front blanc, trait sombre à l'œil et dos sable uni." } },
   { id: "white-fronted-plover-02", species: "white-fronted-plover", src: "photos/birds/white-fronted-plover-02.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
     caption: { en: "Settled low in the sand, white forehead and dark eye-stripe close up.",
-               fr: "Blotti dans le sable, front blanc et trait sombre à l'œil en gros plan." } }
+               fr: "Blotti dans le sable, front blanc et trait sombre à l'œil en gros plan." } },
+  { id: "pied-avocet-01", species: "pied-avocet", src: "photos/birds/pied-avocet-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+    caption: { en: "Swimming, a drop of water hanging from its long upturned bill.",
+               fr: "À la nage, une goutte d'eau suspendue à son long bec recourbé vers le haut." } },
+  { id: "greater-flamingo-02", species: "greater-flamingo", src: "photos/birds/greater-flamingo-02.jpg", orient: "landscape", date: "2026-12-24", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+    caption: { en: "Striding across the shallows with wings open, showing crimson and black.",
+               fr: "Avançant à grands pas dans l'eau peu profonde, ailes ouvertes, rouge vif et noir." } },
+  { id: "eared-grebe-01", species: "eared-grebe", src: "photos/birds/eared-grebe-01.jpg", orient: "landscape", date: "2026-12-24", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+    caption: { en: "In breeding plumage: golden ear tufts and a bright red eye.",
+               fr: "En plumage nuptial : aigrettes dorées et œil rouge vif." } },
+  { id: "cape-bunting-01", species: "cape-bunting", src: "photos/birds/cape-bunting-01.jpg", orient: "landscape", date: "2026-12-26", place: "Twyfelfontein Country Lodge, Kunene, Namibia", gps: "-20.5695, 14.3712",
+    caption: { en: "On rough red rock: black-and-white striped head and chestnut wings.",
+               fr: "Sur une roche rouge et rugueuse : tête rayée de noir et de blanc, ailes châtaines." } }
 ];
 
 /* ---------------------------------------------------------------------
