@@ -256,7 +256,7 @@ window.BIRDS = [
   { id: "golden-tailed-woodpecker", family: "picidae", en: "Golden-tailed Woodpecker", fr: "Pic à queue dorée", sci: "Campethera abingoni",
     first: "2026-07-04", where: "Kalahari Anib Lodge, Hardap, Namibia", gps: "-24.4303, 18.1005", checklist: "S406395881" },
   { id: "pygmy-falcon", family: "falconidae", en: "Pygmy Falcon", fr: "Fauconnet d'Afrique", sci: "Polihierax semitorquatus",
-    first: "2017-01-19", where: "Hardap, Namibia", gps: "-24.9842, 15.2597", checklist: "S420326879" },
+    first: "2017-01-19", where: "Sesriem, Hardap, Namibia", checklist: "S420326879" },
   { id: "grey-headed-bushshrike", family: "malaconotidae", en: "Grey-headed Bushshrike", fr: "Gladiateur de Blanchot", sci: "Malaconotus blanchoti",
     first: "2016-11-01", where: "Chobe NP, Botswana", checklist: "S411705386" },
   { id: "fork-tailed-drongo", family: "dicruridae", en: "Fork-tailed Drongo", fr: "Drongo brillant", sci: "Dicrurus adsimilis",
@@ -798,7 +798,7 @@ window.PHOTOS = [
   { id: "cape-wagtail-02", species: "cape-wagtail", src: "photos/birds/cape-wagtail-02.jpg", orient: "landscape", date: "2026-12-27", place: "Palmwag Lodge, Kunene, Namibia", gps: "-19.8861, 13.9368",
     caption: { en: "Looking back over its shoulder, perched on a weathered post in the grass.",
                fr: "Regardant par-dessus son épaule, perchée sur un piquet usé dans l'herbe." } },
-  { id: "pygmy-falcon-01", species: "pygmy-falcon", src: "photos/birds/pygmy-falcon-01.jpg", orient: "landscape", date: "2017-01-19", place: "Hardap, Namibia", gps: "-24.9842, 15.2597",
+  { id: "pygmy-falcon-01", species: "pygmy-falcon", src: "photos/birds/pygmy-falcon-01.jpg", orient: "landscape", date: "2017-01-19", place: "Sesriem, Hardap, Namibia",
     caption: { en: "On sandy ground with an insect in its bill, red skin around the eye.",
                fr: "Sur le sable, un insecte dans le bec, peau rouge autour de l'œil." } }
 ];
