@@ -821,7 +821,13 @@ window.PHOTOS = [
                fr: "De profil : dos noir, bec jaune à tache rouge." } },
   { id: "kelp-gull-02", species: "kelp-gull", src: "photos/birds/kelp-gull-02.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
     caption: { en: "Calling from the stony shore, bill wide open.",
-               fr: "Criant depuis la rive caillouteuse, bec grand ouvert." } }
+               fr: "Criant depuis la rive caillouteuse, bec grand ouvert." } },
+  { id: "yellow-fronted-tinkerbird-03", species: "yellow-fronted-tinkerbird", src: "photos/birds/yellow-fronted-tinkerbird-03.jpg", orient: "landscape", date: "2026-11-27", place: "Nylsvley Nature Reserve (Dinonyane Lodge), Limpopo, South Africa",
+    caption: { en: "On a slanting branch with something held in its bill, orange forehead aglow.",
+               fr: "Sur une branche inclinée, quelque chose dans le bec, le front orange éclatant." } },
+  { id: "southern-masked-weaver-03", species: "southern-masked-weaver", src: "photos/birds/southern-masked-weaver-03.jpg", orient: "landscape", date: "2026-11-27", place: "Nylsvley Nature Reserve (Dinonyane Lodge), Limpopo, South Africa",
+    caption: { en: "Male on a broken branch among thorns, head turned, red eye in a black mask.",
+               fr: "Mâle sur une branche cassée parmi les épines, tête tournée, œil rouge dans un masque noir." } }
 ];
 
 /* ---------------------------------------------------------------------
