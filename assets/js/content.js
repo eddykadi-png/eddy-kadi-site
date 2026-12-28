@@ -38,7 +38,7 @@ window.SITE = {
   showSampleNotice: false,
   copyrightYear: 2026,
   // Date of your latest eBird import; shown as "Last updated" if it is the newest date.
-  listUpdated: "2026-12-27",
+  listUpdated: "2026-12-28",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
   photoVersion: "4"
@@ -147,6 +147,8 @@ window.BIRDS = [
     first: "2026-11-24", where: "Marievale Bird Sanctuary (Shorebird Pond), Gauteng, South Africa", checklist: "S412806926" },
   { id: "water-thick-knee", family: "burhinidae", en: "Water Thick-knee", fr: "Œdicnème vermiculé", sci: "Burhinus vermiculatus",
     first: "2016-10-31", where: "Zambezi Region, Namibia", gps: "-17.9612, 22.5323", checklist: "S414525738" },
+  { id: "black-winged-stilt", family: "recurvirostridae", en: "Black-winged Stilt", fr: "Échasse blanche", sci: "Himantopus himantopus",
+    first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352", checklist: "S420531361" },
   { id: "pied-avocet", family: "recurvirostridae", en: "Pied Avocet", fr: "Avocette élégante", sci: "Recurvirostra avosetta",
     first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352", checklist: "S419798700" },
   { id: "african-oystercatcher", family: "haematopodidae", en: "African Oystercatcher", fr: "Huîtrier de Moquin", sci: "Haematopus moquini",
@@ -169,6 +171,10 @@ window.BIRDS = [
     first: "2012-04-21", where: "Brandberg White Lady Lodge, Erongo, Namibia", gps: "-21.0190, 14.6857", checklist: "S406513916" },
   { id: "collared-pratincole", family: "glareolidae", en: "Collared Pratincole", fr: "Glaréole à collier", sci: "Glareola pratincola",
     first: "2016-10-31", where: "Bwabwata NP (Kwando Core Area), Namibia", gps: "-17.9317, 23.2769", checklist: "S414517548" },
+  { id: "hartlaubs-gull", family: "laridae", en: "Hartlaub's Gull", fr: "Mouette de Hartlaub", sci: "Chroicocephalus hartlaubii",
+    first: "2017-01-17", where: "Walvis Bay Lagoon, Namibia", gps: "-22.9903, 14.4716", checklist: "S420536468" },
+  { id: "kelp-gull", family: "laridae", en: "Kelp Gull", fr: "Goéland dominicain", sci: "Larus dominicanus",
+    first: "2017-01-17", where: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352", checklist: "S420533588" },
   { id: "african-skimmer", family: "laridae", en: "African Skimmer", fr: "Bec-en-ciseaux d'Afrique", sci: "Rynchops flavirostris",
     first: "2026-09-29", where: "Chobe NP, Botswana", gps: "-17.8071, 25.1683", checklist: "S410934151" },
   { id: "great-crested-grebe", family: "podicipedidae", en: "Great Crested Grebe", fr: "Grèbe huppé", sci: "Podiceps cristatus",
@@ -800,7 +806,22 @@ window.PHOTOS = [
                fr: "Regardant par-dessus son épaule, perchée sur un piquet usé dans l'herbe." } },
   { id: "pygmy-falcon-01", species: "pygmy-falcon", src: "photos/birds/pygmy-falcon-01.jpg", orient: "landscape", date: "2017-01-19", place: "Sesriem, Hardap, Namibia",
     caption: { en: "On sandy ground with an insect in its bill, red skin around the eye.",
-               fr: "Sur le sable, un insecte dans le bec, peau rouge autour de l'œil." } }
+               fr: "Sur le sable, un insecte dans le bec, peau rouge autour de l'œil." } },
+  { id: "black-winged-stilt-01", species: "black-winged-stilt", src: "photos/birds/black-winged-stilt-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+    caption: { en: "Wading on long red legs, their reflection rippling in calm grey water.",
+               fr: "Marchant dans l'eau grise et calme sur ses longues pattes rouges, leur reflet ondulant." } },
+  { id: "hartlaubs-gull-01", species: "hartlaubs-gull", src: "photos/birds/hartlaubs-gull-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Lagoon, Namibia", gps: "-22.9903, 14.4716",
+    caption: { en: "Standing tall on a wall by the water, with deep red bill and legs.",
+               fr: "Bien droite sur un muret au bord de l'eau, bec et pattes rouge foncé." } },
+  { id: "hartlaubs-gull-02", species: "hartlaubs-gull", src: "photos/birds/hartlaubs-gull-02.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Lagoon, Namibia", gps: "-22.9903, 14.4716",
+    caption: { en: "Calling with its bill wide open at the water's edge.",
+               fr: "Criant, bec grand ouvert, au bord de l'eau." } },
+  { id: "kelp-gull-01", species: "kelp-gull", src: "photos/birds/kelp-gull-01.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+    caption: { en: "In profile: black back, yellow bill with a red spot.",
+               fr: "De profil : dos noir, bec jaune à tache rouge." } },
+  { id: "kelp-gull-02", species: "kelp-gull", src: "photos/birds/kelp-gull-02.jpg", orient: "landscape", date: "2017-01-17", place: "Walvis Bay Ramsar Site, Namibia", gps: "-22.9931, 14.4352",
+    caption: { en: "Calling from the stony shore, bill wide open.",
+               fr: "Criant depuis la rive caillouteuse, bec grand ouvert." } }
 ];
 
 /* ---------------------------------------------------------------------
