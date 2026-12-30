@@ -38,7 +38,7 @@ window.SITE = {
   showSampleNotice: false,
   copyrightYear: 2026,
   // Date of your latest eBird import; shown as "Last updated" if it is the newest date.
-  listUpdated: "2026-12-29",
+  listUpdated: "2026-12-30",
   // Change this (e.g. "2", "3"...) whenever you replace a photo file but keep its name,
   // so visitors' browsers load the new version instead of an old saved copy.
   photoVersion: "4"
@@ -84,6 +84,7 @@ window.FAMILIES = [
   { id: "lybiidae", sci: "Lybiidae", en: "African barbets", fr: "Barbicans et barbions", hue: 60 },
   { id: "picidae",     sci: "Picidae",     en: "Woodpeckers", fr: "Pics",             hue: 55 },
   { id: "falconidae", sci: "Falconidae", en: "Falcons", fr: "Faucons", hue: 215 },
+  { id: "psittaculidae", sci: "Psittaculidae", en: "Old World parrots", fr: "Perruches et inséparables", hue: 110 },
   { id: "malaconotidae", sci: "Malaconotidae", en: "Bushshrikes and allies", fr: "Gladiateurs et alliés", hue: 85 },
   { id: "dicruridae", sci: "Dicruridae", en: "Drongos", fr: "Drongos", hue: 240 },
   { id: "laniidae", sci: "Laniidae", en: "Shrikes", fr: "Pies-grièches", hue: 12 },
@@ -271,6 +272,8 @@ window.BIRDS = [
     first: "2017-01-19", where: "Sesriem, Hardap, Namibia", gps: "-24.4871, 15.7994", checklist: "S420326879" },
   { id: "lanner-falcon", family: "falconidae", en: "Lanner Falcon", fr: "Faucon lanier", sci: "Falco biarmicus",
     first: "2026-12-29", where: "Etosha NP (near Halali), Namibia", gps: "-19.0068, 16.4104", checklist: "S420863974" },
+  { id: "rosy-faced-lovebird", family: "psittaculidae", en: "Rosy-faced Lovebird", fr: "Inséparable rosegorge", sci: "Agapornis roseicollis",
+    first: "2026-12-30", where: "Frans Indongo Lodge, Otjozondjupa, Namibia", gps: "-20.2896, 16.9575", checklist: "S421213640" },
   { id: "grey-headed-bushshrike", family: "malaconotidae", en: "Grey-headed Bushshrike", fr: "Gladiateur de Blanchot", sci: "Malaconotus blanchoti",
     first: "2016-11-01", where: "Chobe NP, Botswana", checklist: "S411705386" },
   { id: "fork-tailed-drongo", family: "dicruridae", en: "Fork-tailed Drongo", fr: "Drongo brillant", sci: "Dicrurus adsimilis",
@@ -869,7 +872,10 @@ window.PHOTOS = [
                fr: "Bien droit sur une pierre blanche, stries sombres sur la poitrine." } },
   { id: "african-pipit-02", species: "african-pipit", src: "photos/birds/african-pipit-02.jpg", orient: "landscape", date: "2026-12-29", place: "Etosha NP (near Okaukuejo), Namibia", gps: "-19.1518, 15.8926",
     caption: { en: "Among pale stones, head raised, with a pale eyebrow and patterned back.",
-               fr: "Parmi des pierres claires, tête levée, sourcil pâle et dos écaillé." } }
+               fr: "Parmi des pierres claires, tête levée, sourcil pâle et dos écaillé." } },
+  { id: "rosy-faced-lovebird-01", species: "rosy-faced-lovebird", src: "photos/birds/rosy-faced-lovebird-01.jpg", orient: "landscape", date: "2026-12-30", place: "Frans Indongo Lodge, Otjozondjupa, Namibia", gps: "-20.2896, 16.9575",
+    caption: { en: "A pair bill to bill on a palm frond, one showing its bright blue rump.",
+               fr: "Un couple bec contre bec sur une palme, l'un montrant son croupion bleu vif." } }
 ];
 
 /* ---------------------------------------------------------------------
