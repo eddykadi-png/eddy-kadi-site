@@ -875,7 +875,13 @@ window.PHOTOS = [
                fr: "Parmi des pierres claires, tête levée, sourcil pâle et dos écaillé." } },
   { id: "rosy-faced-lovebird-01", species: "rosy-faced-lovebird", src: "photos/birds/rosy-faced-lovebird-01.jpg", orient: "landscape", date: "2026-12-30", place: "Frans Indongo Lodge, Otjozondjupa, Namibia", gps: "-20.2896, 16.9575",
     caption: { en: "A pair bill to bill on a palm frond, one showing its bright blue rump.",
-               fr: "Un couple bec contre bec sur une palme, l'un montrant son croupion bleu vif." } }
+               fr: "Un couple bec contre bec sur une palme, l'un montrant son croupion bleu vif." } },
+  { id: "rosy-faced-lovebird-02", species: "rosy-faced-lovebird", src: "photos/birds/rosy-faced-lovebird-02.jpg", orient: "landscape", date: "2026-12-30", place: "Frans Indongo Lodge, Otjozondjupa, Namibia", gps: "-20.2896, 16.9575",
+    caption: { en: "In profile among palm leaves, red forehead and pink face against the green.",
+               fr: "De profil parmi les palmes, front rouge et face rose sur fond vert." } },
+  { id: "rosy-faced-lovebird-03", species: "rosy-faced-lovebird", src: "photos/birds/rosy-faced-lovebird-03.jpg", orient: "landscape", date: "2026-12-30", place: "Frans Indongo Lodge, Otjozondjupa, Namibia", gps: "-20.2896, 16.9575",
+    caption: { en: "Facing the camera on a palm frond, head turned to one side.",
+               fr: "Face à l'objectif sur une palme, la tête tournée de côté." } }
 ];
 
 /* ---------------------------------------------------------------------
